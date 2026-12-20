@@ -2,8 +2,6 @@
 
 Turn unclear client project requests into clear, structured, editable project briefs.
 
-> **Status:** MVP built for a hackathon. Local development, automated tests and the production build were verified. The Vercel deployment itself must be done by you (steps below) — it has **not** been tested on a live Vercel account.
-
 ## Problem
 
 Freelancers and small teams receive requests such as *"Build a modern website. Make it simple. Complete it ASAP."* These do not state pages, features, content, deadlines, responsibilities or acceptance criteria, which leads to scope confusion, delays and rework.
